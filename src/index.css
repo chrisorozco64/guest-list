@@ -1,0 +1,35 @@
+h1 {
+    text-align: center;
+}
+
+.guestList {
+    margin: 0 auto;
+    width: 70%;
+}
+
+.guestList,
+th,
+td {
+  border: 1px solid;
+  border-collapse: collapse;
+  padding: 0.5rem 1rem;
+}
+
+.guestList tbody tr:hover {
+  background-color: lightgrey;
+}
+
+.guestDetails {
+  margin: 1rem auto;
+  width: 67%;
+  border: 1px solid black;
+  padding: 1rem;
+}
+
+.guestDetails h2, p {
+  margin: 0 0 0.55rem;
+}
+
+.guestDetails button {
+  width: 10%;
+}
